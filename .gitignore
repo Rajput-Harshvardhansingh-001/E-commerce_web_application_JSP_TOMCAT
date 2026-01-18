@@ -1,0 +1,47 @@
+
+---
+
+## 🚫 `.gitignore` (Perfect for JSP / Tomcat Projects)
+
+```gitignore
+# Compiled class files
+*.class
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Build directories
+bin/
+build/
+out/
+target/
+
+# Tomcat specific
+work/
+temp/
+logs/
+
+# Generated WAR files
+*.war
+
+# JDBC driver (optional – keep ignored if not redistributing)
+WebContent/lib/*.jar
+
+# Environment / local config
+*.env
+
+# Database dumps
+*.sql
+
+# Backup files
+*.bak
+*.tmp

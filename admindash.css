@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+  }
+  
+  body {
+    height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background-image: linear-gradient(135deg, #f5f7fa 0%, #e2ddc3 100%);
+    background-repeat: no-repeat;
+  }
+  
+  header {
+    max-width: 1310px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    margin-bottom: 6rem;
+  }
+  
+  .navbar {
+    background-color:#fff8ee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem 2rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  .navbar .logo a {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #f39c12;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+  }
+  
+  .navbar .logo a:hover {
+    color: #e74c3c;
+    text-shadow: 0 0 10px rgba(243, 156, 18, 0.8);
+  }
+  
+  .nav-links-left, .nav-links-right {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+  }
+  
+  .nav-links-left a, .nav-links-right a {
+    color: #000;
+    font-size: 1.2rem;
+    transition: 0.3s;
+    position: relative;
+  }
+  
+  .nav-links-left a:hover, .nav-links-right a:hover {
+    color: #ff9f05;
+    transform: scale(1.1);
+  }
+  
+  .nav-links-left a::after, .nav-links-right a::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #f39c12;
+    transition: width 0.3s ease;
+  }
+  
+  .nav-links-left a:hover::after, .nav-links-right a:hover::after {
+    width: 100%;
+  }
+  
+  
+  .dashboard-container{
+    max-width: 1310px;
+    margin: auto;
+    padding: 2rem 0;
+    text-align: center;
+  }
+
+  .head-tittle h1{
+    font-size: 2.45rem;
+    color: #8f600e;
+    margin-bottom: 4rem;
+}
+.admin-features{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 2rem;
+    row-gap: 5rem;
+}
+.icon img{
+    height: 9rem;
+    margin-bottom: 2rem;
+}
+.icon img:hover{
+    cursor: pointer;
+}
+.feature-tittle{
+    font-size: 1.5rem;
+    color: #c77700;
+    font-weight: 550;
+}
+.feature-card{
+    border: 3px solid rgb(253, 188, 83);
+    border-radius: 10px;
+    padding: 2rem ;
+    transition: background 0.5s ease;
+}
+.feature-card:hover{
+    background-color: #ffd899;
+}
